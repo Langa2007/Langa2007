@@ -65,11 +65,11 @@ My principle: speed is useful, but understanding, sound judgment, and responsibi
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/PLpgSQL-555555?style=for-the-badge" alt="PLpgSQL" />
   <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
-  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
   <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS" />
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
   <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
   <img src="https://img.shields.io/badge/Shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Shell" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
   <img src="https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white" alt="CMake" />
   <img src="https://img.shields.io/badge/GDScript-555555?style=for-the-badge" alt="GDScript" />
@@ -265,24 +265,24 @@ I'm interested in collaborating on meaningful backend, open-source, Web3, distri
 
 | Language | Percentage | Distribution |
 |:---|---:|:---|
-| **JavaScript** | 37.76% | `███████████░░░░░░░░░░░░░░░░░░░` |
-| **Java** | 12.28% | `████░░░░░░░░░░░░░░░░░░░░░░░░░░` |
-| **Go** | 9.99% | `███░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
-| **Solidity** | 8.86% | `███░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
-| **Python** | 8.77% | `███░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
-| **Vue** | 6.27% | `██░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
-| **TypeScript** | 5.88% | `██░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
+| **JavaScript** | 37.68% | `███████████░░░░░░░░░░░░░░░░░░░` |
+| **Java** | 12.25% | `████░░░░░░░░░░░░░░░░░░░░░░░░░░` |
+| **Go** | 10.04% | `███░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
+| **Solidity** | 8.84% | `███░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
+| **Python** | 8.75% | `███░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
+| **Vue** | 6.29% | `██░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
+| **TypeScript** | 5.87% | `██░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
 | **PLpgSQL** | 2.80% | `█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
 | **Dart** | 1.74% | `█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
+| **CSS** | 1.72% | `█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
 | **Rust** | 1.71% | `█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
-| **CSS** | 1.65% | `░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
 | **HTML** | 0.52% | `░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
+| **Shell** | 0.42% | `░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
 | **C++** | 0.41% | `░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
-| **Shell** | 0.39% | `░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
 | **Kotlin** | 0.32% | `░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
 | **CMake** | 0.28% | `░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
 | **GDScript** | 0.16% | `░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
-| **Makefile** | 0.05% | `░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
+| **Makefile** | 0.06% | `░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
 | **Dockerfile** | 0.04% | `░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
 | **PowerShell** | 0.03% | `░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
 | **Cypher** | 0.03% | `░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
