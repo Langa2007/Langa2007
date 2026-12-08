@@ -265,7 +265,7 @@ I'm interested in collaborating on meaningful backend, open-source, Web3, distri
 
 | Language | Percentage | Distribution |
 |:---|---:|:---|
-| **Go** | 30.73% | `█████████░░░░░░░░░░░░░░░░░░░░░` |
+| **Go** | 30.72% | `█████████░░░░░░░░░░░░░░░░░░░░░` |
 | **JavaScript** | 23.22% | `███████░░░░░░░░░░░░░░░░░░░░░░░` |
 | **Python** | 10.98% | `███░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
 | **Solidity** | 9.58% | `███░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
